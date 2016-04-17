@@ -1,6 +1,6 @@
 #Intel Edison: Integration with Google Cloud Vision API (Python)
 
-## Prerequisites:
+## Prerequisites
 1. The Edison card should run the most updated version of Yocto Linux (1.7.3).
 1. The card has to be connected to the internet via [WiFi](https://software.intel.com/en-us/connecting-your-intel-edison-board-using-wifi).
 
