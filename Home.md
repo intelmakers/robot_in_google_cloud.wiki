@@ -5,3 +5,7 @@ Please follow the instructions [here](https://github.com/intelmakers/robot_in_go
 
 ###Installation of OpenCV
 Please follow the instructions [here](https://github.com/intelmakers/robot_in_google_cloud/wiki/Installation_of_OpenCV)
+
+###Transferring files to the Edison card
+If you prefer to make all the file operation from GUI, [WinCSP](https://winscp.net/eng/docs/guide_connect) is right for you!
+
