@@ -1,0 +1,24 @@
+#Intel Edison: Installation of OpenCV (Python)
+
+Based on [this](http://makezine.com/projects/make-43/photographic-memory/) article.
+
+## Prerequisites
+1. The Edison card should run the most updated [FW](https://software.intel.com/en-us/iot/hardware/edison/downloads) version (1.7.3).
+1. The card has to be connected to the internet via [WiFi](https://software.intel.com/en-us/connecting-your-intel-edison-board-using-wifi).
+
+## Installation
+1. Install the latest IoT Developer Kit Libraries:
+    `echo "src intel-iotdk http://iotdk.intel.com/repos/3.0/intelgalactic/opkg/i586" > /etc/opkg/intel-iotdk.conf`
+2. Update the package repository, then upgrade all the packages:
+`opkg update
+opkg upgrade`
+3. Add an Unofficial Package Repository:
+    * `echo "src/gz all http://repo.opkg.net/edison/repo/all" >> /etc/opkg/base-feeds.conf`
+    * `echo "src/gz edison http://repo.opkg.net/edison/repo/edison" >> /etc/opkg/base-feeds.conf`
+    * `echo "src/gz core2-32 http://repo.opkg.net/edison/repo/core2-32" >> /etc/opkg/base-feeds.conf`
+4. Update the repository index again, since you just added new package locations:
+    `opkg update`
+5. Install NumPy, OpenCV, and OpenCV-Python:
+    `opkg install python-numpy opencv python-opencv`
+
+That’s it! All the necessary packages are installed.
