@@ -21,4 +21,8 @@ opkg upgrade`
 5. Install NumPy, OpenCV, and OpenCV-Python:
     `opkg install python-numpy opencv python-opencv`
 
-That’s it! All the necessary packages are installed.
+That’s it! All the necessary packages are installed. To run demo application:
+1. Copy OpenCV_demo git directory to the Edison
+2. Enter OpenCV_demo directory: `cd ~/OpenCV_demo`
+3. Run the test: `python test.py`
+4. Check the results file (in_facefound.png) in the same directory.
