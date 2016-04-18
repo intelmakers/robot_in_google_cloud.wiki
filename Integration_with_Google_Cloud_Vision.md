@@ -11,7 +11,7 @@
 `pip install --upgrade google-api-python-client`
 3. Follow the [link](https://developers.google.com/identity/protocols/application-default-credentials#whentouse) to create Google Application Default Credentials. The result of this process is creation and downloading of a credentials file (.json).
 4. Create a folder for your project
-5. Copy your project files to this newly created directory
+5. Copy files from GoogleCloudAPI demo project to this newly created directory
 6. Copy the created credentials file (.json) to this folder
 7. Create environment variable GOOGLE_APPLICATION_CREDENTIALS. It should point to the credentials file (.json)
 `export GOOGLE_APPLICATION_CREDENTIALS=<ABSOLUTE_PATH_TO_JSON_FILE>`
