@@ -15,5 +15,5 @@
 6. Copy the created credentials file (.json) to this folder
 7. Create environment variable GOOGLE_APPLICATION_CREDENTIALS. It should point to the credentials file (.json)
 `export GOOGLE_APPLICATION_CREDENTIALS=<ABSOLUTE_PATH_TO_JSON_FILE>`
-8. That's all. You can run your project. Enjoy!
+8. That's all. You can test the project: `python test.ty demo-image.jpg`
  
