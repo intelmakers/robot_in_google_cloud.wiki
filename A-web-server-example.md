@@ -1,0 +1,1 @@
+WimpleWebServer project is an example how to control Edison based example from any web browser.
