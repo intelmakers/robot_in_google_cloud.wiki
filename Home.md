@@ -9,3 +9,6 @@ Please follow the instructions [here](https://github.com/intelmakers/robot_in_go
 ###Transferring files to the Edison card
 If you prefer to make all the file operation from GUI, [WinCSP](https://winscp.net/eng/docs/guide_connect) is right for you!
 
+###Web Server Example
+Please read the explanations [here](https://github.com/intelmakers/robot_in_google_cloud/wiki/A-web-server-example)
+
