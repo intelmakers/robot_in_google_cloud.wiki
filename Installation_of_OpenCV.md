@@ -30,4 +30,4 @@ That’s it! All the necessary packages are installed.
 3. Connect your camera to Edison's OTG uUSB port
 4. On Edison (also at following steps), move to OpenCV directory: `cd ~/OpenCV`
 5. Run the test: `python test.py`
-6. Check the results file (in_facefound.png) in the same directory.
+6. Check the results file (facefound.png) in the same directory.
