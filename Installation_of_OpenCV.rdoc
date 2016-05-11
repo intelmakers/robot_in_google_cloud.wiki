@@ -19,7 +19,7 @@ Based on [this](http://makezine.com/projects/make-43/photographic-memory/) artic
    Use 'less /etc/opkg/base-feeds.conf' to make sure the lines were added. Then press 'q' to exit 'less' viewer. 
 4. Update packages again:
     `opkg update`
-5. Install NumPy, OpenCV, and OpenCV-Python:
+5. Install NumPy, OpenCV, and OpenCV-Python (this step may take few minutes):
     `opkg install python-numpy opencv python-opencv`
 
 That’s it! All the necessary packages are installed. To run a demo application:
