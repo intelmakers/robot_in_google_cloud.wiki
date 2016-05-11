@@ -16,6 +16,7 @@ Based on [this](http://makezine.com/projects/make-43/photographic-memory/) artic
     `echo "src/gz all http://repo.opkg.net/edison/repo/all" >> /etc/opkg/base-feeds.conf`
     `echo "src/gz edison http://repo.opkg.net/edison/repo/edison" >> /etc/opkg/base-feeds.conf`
     `echo "src/gz core2-32 http://repo.opkg.net/edison/repo/core2-32" >> /etc/opkg/base-feeds.conf`
+   Use 'less /etc/opkg/base-feeds.conf' to make sure the lines were added. Then press 'q' to exit 'less' viewer. 
 4. Update packages again:
     `opkg update`
 5. Install NumPy, OpenCV, and OpenCV-Python:
