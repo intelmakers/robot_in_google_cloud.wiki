@@ -1,12 +1,12 @@
-#Intel Edison: Installation of OpenCV (Python)
+((*#Intel Edison: Installation of OpenCV (Python)*))
 
 Based on [this](http://makezine.com/projects/make-43/photographic-memory/) article.
 
-## Prerequisites
+((*## Prerequisites*))
 1. The Edison card should run the most updated [FW](https://software.intel.com/en-us/iot/hardware/edison/downloads) version (1.7.3).
 1. The card has to be connected to the internet via [WiFi](https://software.intel.com/en-us/connecting-your-intel-edison-board-using-wifi).
 
-## Installation
+((*## Installation*))
 1. Create intel-iotdk.conf file for latest package of "IoT Developer Kit Libraries" to be installed at the next step. (Use Ctrl+C to copy the below line and use right mouse click to paste it at PuTTY):
     `echo "src intel-iotdk http://iotdk.intel.com/repos/3.0/intelgalactic/opkg/i586" > /etc/opkg/intel-iotdk.conf`
 2. Update the package repository, then upgrade all the packages. This step will use the above file:
@@ -22,8 +22,11 @@ Based on [this](http://makezine.com/projects/make-43/photographic-memory/) artic
 5. Install NumPy, OpenCV, and OpenCV-Python (this step may take few minutes):
     `opkg install python-numpy opencv python-opencv`
 
-That’s it! All the necessary packages are installed. To run a demo application:
- 1. Copy OpenCV git directory to the Edison
- 2. Enter OpenCV directory: `cd ~/OpenCV`
- 3. Run the test: `python test.py`
- 4. Check the results file (in_facefound.png) in the same directory.
+That’s it! All the necessary packages are installed. 
+
+((*## Test *))
+1. Use "Download Zip" button at  https://github.com/intelmakers/robot_in_google_cloud to get OpenCV folder from git 
+2. Copy OpenCV folder directory to your Edison 
+3. On Edison (also at following steps), move to OpenCV directory: `cd ~/OpenCV`
+4. Run the test: `python test.py`
+5.  Check the results file (in_facefound.png) in the same directory.
