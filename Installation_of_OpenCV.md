@@ -9,14 +9,14 @@ Based on [this](http://makezine.com/projects/make-43/photographic-memory/) artic
 ## Installation
 1. Create intel-iotdk.conf file for latest package of "IoT Developer Kit Libraries" to be installed at the next step:
     `echo "src intel-iotdk http://iotdk.intel.com/repos/3.0/intelgalactic/opkg/i586" > /etc/opkg/intel-iotdk.conf`
-2. Update the package repository, then upgrade all the packages:
-`opkg update
-opkg upgrade`
-3. Add an Unofficial Package Repository:
-    * `echo "src/gz all http://repo.opkg.net/edison/repo/all" >> /etc/opkg/base-feeds.conf`
-    * `echo "src/gz edison http://repo.opkg.net/edison/repo/edison" >> /etc/opkg/base-feeds.conf`
-    * `echo "src/gz core2-32 http://repo.opkg.net/edison/repo/core2-32" >> /etc/opkg/base-feeds.conf`
-4. Update the repository index again, since you just added new package locations:
+2. Update the package repository, then upgrade all the packages. This step will use the above file:
+`opkg update`
+`opkg upgrade`
+3. Add links to unofficial repositories to base-feeds.conf:
+    `echo "src/gz all http://repo.opkg.net/edison/repo/all" >> /etc/opkg/base-feeds.conf`
+    `echo "src/gz edison http://repo.opkg.net/edison/repo/edison" >> /etc/opkg/base-feeds.conf`
+    `echo "src/gz core2-32 http://repo.opkg.net/edison/repo/core2-32" >> /etc/opkg/base-feeds.conf`
+4. Update packages again:
     `opkg update`
 5. Install NumPy, OpenCV, and OpenCV-Python:
     `opkg install python-numpy opencv python-opencv`
