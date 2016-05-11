@@ -29,5 +29,5 @@ That’s it! All the necessary packages are installed.
 2. Copy OpenCV folder directory to your Edison ([https://github.com/intelmakers/GETTING-STARTED/wiki/File-transfer-using-Edison-flash-drive](https://github.com/intelmakers/GETTING-STARTED/wiki/File-transfer-using-Edison-flash-drive))
 3. Connect your camera to Edison's OTG uUSB port
 4. On Edison (also at following steps), move to OpenCV directory: `cd ~/OpenCV`
-5. Run the test: `python test.py`
-6. Check the results file (facefound.png) in the same directory.
+5. To test image capturing run the test: `python capture.py`. And check image.jpg created 
+6. To check face-detection run 'python test.py' and check facefound.png is created 
