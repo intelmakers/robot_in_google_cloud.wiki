@@ -26,7 +26,8 @@ That’s it! All the necessary packages are installed.
 
 ((*## Test *))
 1. Use "Download Zip" button at  https://github.com/intelmakers/robot_in_google_cloud to get OpenCV folder from git 
-2. Copy OpenCV folder directory to your Edison 
-3. On Edison (also at following steps), move to OpenCV directory: `cd ~/OpenCV`
-4. Run the test: `python test.py`
-5.  Check the results file (in_facefound.png) in the same directory.
+2. Copy OpenCV folder directory to your Edison ([https://github.com/intelmakers/GETTING-STARTED/wiki/File-transfer-using-Edison-flash-drive](https://github.com/intelmakers/GETTING-STARTED/wiki/File-transfer-using-Edison-flash-drive))
+3. Connect your camera to Edison's OTG uUSB port
+4. On Edison (also at following steps), move to OpenCV directory: `cd ~/OpenCV`
+5. Run the test: `python test.py`
+6. Check the results file (in_facefound.png) in the same directory.
