@@ -7,7 +7,7 @@ Based on [this](http://makezine.com/projects/make-43/photographic-memory/) artic
 1. The card has to be connected to the internet via [WiFi](https://software.intel.com/en-us/connecting-your-intel-edison-board-using-wifi).
 
 ## Installation
-1. Install the latest IoT Developer Kit Libraries:
+1. Create intel-iotdk.conf file for latest package of "IoT Developer Kit Libraries" to be installed at the next step:
     `echo "src intel-iotdk http://iotdk.intel.com/repos/3.0/intelgalactic/opkg/i586" > /etc/opkg/intel-iotdk.conf`
 2. Update the package repository, then upgrade all the packages:
 `opkg update
