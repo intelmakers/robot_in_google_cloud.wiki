@@ -10,7 +10,7 @@ TBD
 
 ###Software
 * Robo-car control: TBD 
-* Google Cloud API usage example: https://github.com/intelmakers/robot_in_google_cloud/tree/master/GoogleCloudAPI
+* [Google Cloud API usage example](https://github.com/intelmakers/robot_in_google_cloud/tree/master/GoogleCloudAPI)
 
 ##Additional Information
 ###Components
