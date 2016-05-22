@@ -1,10 +1,9 @@
 #Welcome to the Robot in Google Cloud!
 #Information for the Event
 ###Schematics
-- Configuration#1: Edison at Sparkfun base and with static camera
-https://github.com/intelmakers/robot_in_google_cloud/blob/master/schematics/pics_event/ver01_no_servo.jpg
-- Configuration#2: Edison at Sparkfun and with moving camera
-TBD
+- Configuration#1: [Edison at Sparkfun base and with static camera](
+https://github.com/intelmakers/robot_in_google_cloud/blob/master/schematics/pics_event/ver01_no_servo.jpg)
+- Configuration#2: [Edison at Sparkfun and with moving camera](https://github.com/intelmakers/robot_in_google_cloud/blob/master/schematics/pics_event/ver01_servo.jpg)
 - Configuration#3: Edison at Arduino base and with moving camera
 TBD
 
