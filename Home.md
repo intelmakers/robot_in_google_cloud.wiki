@@ -21,11 +21,11 @@ https://github.com/intelmakers/robot_in_google_cloud/wiki/Components
 
 ###Installation of Google Cloud Vision API
 - Instructions are [here](https://github.com/intelmakers/robot_in_google_cloud/wiki/Integration_with_Google_Cloud_Vision)
-- Google Cloud API usage example: https://github.com/intelmakers/robot_in_google_cloud/tree/master/GoogleCloudAPI
+- [Google Cloud API usage example](https://github.com/intelmakers/robot_in_google_cloud/tree/master/GoogleCloudAPI)
 
 ###Installation of OpenCV
 - Instructions are [here](https://github.com/intelmakers/robot_in_google_cloud/wiki/Installation_of_OpenCV)
-- OpenCV usage examples: https://github.com/intelmakers/robot_in_google_cloud/tree/master/OpenCV
+- [OpenCV usage examples](https://github.com/intelmakers/robot_in_google_cloud/tree/master/OpenCV)
 
 ###Transferring files to the Edison card
 - File operation from GUI: [WinCSP](https://winscp.net/eng/docs/guide_connect)  
@@ -33,4 +33,4 @@ https://github.com/intelmakers/robot_in_google_cloud/wiki/Components
 
 ###Web Server Example
 - Please read the explanations [here](https://github.com/intelmakers/robot_in_google_cloud/wiki/A-web-server-example)
-- Web Server Example code: https://github.com/intelmakers/robot_in_google_cloud/tree/master/SimpleWebServer
+- [Web Server Example code](https://github.com/intelmakers/robot_in_google_cloud/tree/master/SimpleWebServer)
