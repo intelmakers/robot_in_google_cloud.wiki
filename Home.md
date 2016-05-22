@@ -3,6 +3,9 @@
 ###Chematics
 
 ##Additional Information
+###Getting started with Intel HW
+[Getting Started](https://github.com/intelmakers/GETTING-STARTED/wiki)
+
 ###Installation of Google Cloud Vision API
 Please follow the instructions [here](https://github.com/intelmakers/robot_in_google_cloud/wiki/Integration_with_Google_Cloud_Vision)
 
