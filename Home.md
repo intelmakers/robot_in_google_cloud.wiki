@@ -4,7 +4,8 @@
 https://github.com/intelmakers/robot_in_google_cloud/tree/master/schematics/pics_event
 
 ###Software
-Google Cloud API usage example: https://github.com/intelmakers/robot_in_google_cloud/tree/master/GoogleCloudAPI
+* Robo-car control: TBD 
+* Google Cloud API usage example: https://github.com/intelmakers/robot_in_google_cloud/tree/master/GoogleCloudAPI
 
 ##Additional Information
 ###Getting started with Intel HW
