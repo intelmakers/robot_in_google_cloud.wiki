@@ -1,13 +1,22 @@
 #Welcome to the Robot in Google Cloud!
 #Information for the Event
-###Chematics
-https://github.com/intelmakers/robot_in_google_cloud/tree/master/schematics/pics_event
+###Schematics
+- Configuration#1: Edison at Sparkfun base and with static camera
+https://github.com/intelmakers/robot_in_google_cloud/blob/master/schematics/pics_event/ver01_no_servo.jpg
+- Configuration#2: Edison at Sparkfun and with moving camera
+TBD
+- Configuration#3: Edison at Arduino base and with moving camera
+TBD
+
 
 ###Software
 * Robo-car control: TBD 
 * Google Cloud API usage example: https://github.com/intelmakers/robot_in_google_cloud/tree/master/GoogleCloudAPI
 
 ##Additional Information
+###Components
+https://github.com/intelmakers/robot_in_google_cloud/wiki/Components
+
 ###Getting started with Intel HW
 [Getting Started](https://github.com/intelmakers/GETTING-STARTED/wiki)
 
