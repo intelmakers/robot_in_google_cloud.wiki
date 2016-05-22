@@ -1,6 +1,9 @@
 #Welcome to the Robot in Google Cloud!
 #Information for the Event
 ###Chematics
+https://github.com/intelmakers/robot_in_google_cloud/tree/master/schematics/pics_event
+
+###Software
 
 ##Additional Information
 ###Getting started with Intel HW
