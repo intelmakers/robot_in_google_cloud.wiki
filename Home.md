@@ -11,14 +11,14 @@
 8. Combine everything and be creative.
 
 
-###Schematics
+##Schematics
 - Configuration#1: [Edison at Sparkfun base and with static camera](
 https://github.com/intelmakers/robot_in_google_cloud/blob/master/schematics/pics_event/ver01_sparcfun.jpg)
 - Configuration#2: [Edison at Sparkfun and with moving camera](https://github.com/intelmakers/robot_in_google_cloud/blob/master/schematics/pics_event/ver02_sparkfun_servo.jpg)
 - Configuration#3: [Edison at Arduino base and with moving camera](https://github.com/intelmakers/robot_in_google_cloud/blob/master/schematics/pics_event/ver03_edison_arduino.jpg)
 
 
-###Software
+##Software
 * Robo-car control: TBD 
 * [Google Cloud API usage example](https://github.com/intelmakers/robot_in_google_cloud/tree/master/GoogleCloudAPI)
 
