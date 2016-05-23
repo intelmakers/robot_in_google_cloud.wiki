@@ -1,5 +1,16 @@
 #Welcome to the Robot in Google Cloud!
 #Information for the Event
+##Step-bystep
+1. Connect to WLAN: TBD
+2. Install Putty
+3. Install WinScp
+4. Connect to Edisson through WLAN using Putty SSH
+5. Create Google Account: TBD  
+6. Move car using your smartphone/laptop and car's HTTP-server (8080)
+7. Connect to Google cloud with example
+8. Combine everything and be creative.
+
+
 ###Schematics
 - Configuration#1: [Edison at Sparkfun base and with static camera](
 https://github.com/intelmakers/robot_in_google_cloud/blob/master/schematics/pics_event/ver01_sparcfun.jpg)
