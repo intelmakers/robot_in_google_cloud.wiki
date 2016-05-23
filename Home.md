@@ -4,11 +4,12 @@
 1. Connect to WLAN: TBD
 2. Install Putty
 3. Install WinScp
-4. Connect to Edisson through WLAN using Putty SSH
-5. Create Google Account: TBD  
-6. Move car using your smartphone/laptop and car's HTTP-server (8080)
-7. Connect to Google cloud with example
-8. Combine everything and be creative.
+4. (optional if wired access will be necessary) Install [Intel Edison Driver](http://downloadmirror.intel.com/24909/eng/IntelEdisonDriverSetup1.2.1.exe) 
+5. Connect to Edisson through WLAN using Putty SSH
+6. Create Google Account: TBD  
+7. Move car using your smartphone/laptop and car's HTTP-server (8080)
+8. Connect to Google cloud with example
+9. Combine everything and be creative.
 
 
 ##Schematics
