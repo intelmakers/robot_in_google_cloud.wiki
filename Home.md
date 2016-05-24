@@ -12,6 +12,7 @@
 
 #### <u> Install WinScp </u>
 * From [here](https://winscp.net/eng/docs/guide_install)  
+   * Choose Typical Installation and Commander Interface (for other options accept the default)  
 * For copying files between your computer and Edison on other Operating Systems look [here](https://github.com/intelmakers/GETTING-STARTED/wiki/Edison:-Ways-to-Transfer-Files-to-from-Intel-Edison) 
 
 #### <u> Connecting to your robot car </u>
@@ -52,11 +53,22 @@ Otherwise:
   Now you should See a page with Intel Logo and title "Device Information. 
   - **BASE URL** = http://address you got/  
   -  **ROBOT IP** = address you got
+* Close Putty
 * Disconnect your computer from the Edison and if required connect back  the cable you disconnected. 
   
-#### <u> Connect to Edisson through WLAN using Putty SSH </u>
+#### <u> Connect to Edison through WLAN using Putty SSH </u>
+* Start Putty and set:
+ <blockquote>
+    Connection type: SSH  
+    Host Name or IP address: **ROBOT IP**
+ </blockquote>
+* Click Open and in the Putty Security Alert window Click on Yes
+* Login as: root, password:  intel_edison
+* This should be kept open till the end of the session (you can re-open if it gets disconnected)
 
+#### <u> Connect to Edison with WinSCP </u>
 
+ 
 #### <u> Setup Google Account </u>
 7. Create Google Account: TBD  
 8. Move car using your smartphone/laptop and car's HTTP-server (8080)
