@@ -1,19 +1,26 @@
 #Information for the Event
 ##Step-by-step
-1. Connect yoru computer to WLAN (you can connect also your phone if you would like to control the robot via your phone)
+####<u>Connect yoru computer to WLAN</u>  
+(you can connect also your phone if you would like to control the robot via your phone)  
+ <blockquote>
       hotspot name: intel_makers
       <br>password: 23456789 
-2. Install Putty:
-   - Windows version is found [here](https://the.earth.li/~sgtatham/putty/latest/x86/putty.exe)  
-   - For other Operating Systems check [here](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
+ </blockquote>
+####<u>Install Putty</u>
+* Windows version is found [here](https://the.earth.li/~sgtatham/putty/latest/x86/putty.exe)  
+* For other Operating Systems check [here](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
 
-3. Install WinScp from [here](https://winscp.net/eng/docs/guide_install)  
-   For copying files between your computer and Edison on other Operating Systems look [here](https://github.com/intelmakers/GETTING-STARTED/wiki/Edison:-Ways-to-Transfer-Files-to-from-Intel-Edison) 
-4. Connecting to your robot car:  
+#### <u> Install WinScp </u>
+* From [here](https://winscp.net/eng/docs/guide_install)  
+* For copying files between your computer and Edison on other Operating Systems look [here](https://github.com/intelmakers/GETTING-STARTED/wiki/Edison:-Ways-to-Transfer-Files-to-from-Intel-Edison) 
+
+#### <u> Connecting to your robot car </u>
     Pickup your Robot - the Edison chip has a sticker on it with the writing **edison"number"** (example: edison17)  
     Type in your broswer http://**edison"number"**.local/ (for example: http://edison17.local/)
 
-    If you get to a page with Intel Logo and title "Device Information you can skip to stage 6 ""
+    If you get to a page with Intel Logo and title "Device Information you can skip to stage ""
+
+Otherwise:
 
 
 Try connecting in your browser to 
