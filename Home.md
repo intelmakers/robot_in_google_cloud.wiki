@@ -104,12 +104,14 @@ On your Computer
 * Follow the instructions to create a new account
 * When the account is ready go to [Google Application Default Credentials](https://developers.google.com/identity/protocols/application-default-credentials#howtheywork) and follow the instructions  in part #1 from a to f in order to get a .json credentials file
 
-#### <u> update the robot to goto the cloud </u>
+#### <u> Update your robot for the cloud </u>
 * Hit Ctrl-C to stop the car
 * With WinSCP Copy the json file you downloaded to root's homedir
 * In Putty type "export GOOGLE_APPLICATION_CREDENTIALS=/home/root/<your file>"
 * In the file "http_response_handler.py" there are 4 lines commented out with **#CLOUD** un-comment them
 * type: "python edison_web_server.py" again
+* Your application will fail and give you a URL to enable your credentials - enter it in your computer browser and click enable.
+* type: "python edison_web_server.py" again now it should work.
 
 #### <u> Combine everything and be creative. </u>
 now it is your turn ...
