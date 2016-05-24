@@ -48,9 +48,10 @@ Otherwise:
  <code>
     ifconfig | grep "inet addr" | tail -1
  </code>
-* Take the inet address and put it in your browser (example: 192.168.0.104)
+* Take the inet address you got and put it in your browser (example: 192.168.0.104)
   Now you should See a page with Intel Logo and title "Device Information. 
-  this is also your **BASE URL**  
+  - **BASE URL** = http://address you got/  
+  -  **ROBOT IP** = address you got
 * Disconnect your computer from the Edison and if required connect back  the cable you disconnected. 
   
 #### <u> Connect to Edisson through WLAN using Putty SSH </u>
