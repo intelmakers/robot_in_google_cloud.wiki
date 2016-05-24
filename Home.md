@@ -1,7 +1,7 @@
 #Information for the Event
 ##Step-by-step
-####<u>Connect yoru computer to WLAN</u>  
-(you can connect also your phone if you would like to control the robot via your phone)  
+####<u>Connect your computer to WLAN</u>  
+(you can connect also your phone, if you would like to control the robot via your phone)  
  <blockquote>
       hotspot name: intel_makers
       <br>password: 23456789 
@@ -27,8 +27,7 @@ Type in your browser URL   http://**edison"number"**.local/ (for example: http:/
   -  **ROBOT IP** = **edison"number"**.local 
   -  You can skip to stage [Connect to Edisson through WLAN using Putty SSH ](https://github.com/intelmakers/robot_in_google_cloud/wiki#-connect-to-edisson-through-wlan-using-putty-ssh-)
 
-
-Otherwise:
+If the above option didn't work:
 * Install [Intel Edison Driver](http://downloadmirror.intel.com/24909/eng/IntelEdisonDriverSetup1.2.1.exe) 
 * Get A micro USB data cable  
 * Connect the cable to the serial port of your Edison board.  
