@@ -1,4 +1,3 @@
-#Welcome to the Robot in Google Cloud!
 #Information for the Event
 ##Step-bystep
 1. Connect to WLAN: TBD
