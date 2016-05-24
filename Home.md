@@ -39,7 +39,7 @@ If the above option didn't work:
 * Start Putty and set:
  <blockquote>
     Connection type: Serial  
-    Serial Line:  The COM number you found   
+    Serial Line:  The COM number you found   (e.g. COM7)
     Speed: 115200  
  </blockquote>
 * Click Open and in the new window press enter until you get a unix logon prompt (1-3 times)
@@ -74,10 +74,10 @@ If the above option didn't work:
 * Start WinSCP
 * Select New Connection
  <blockquote>
-    Protocol: SFTP
-    Host name:  **ROBOT IP**
-    User name: root
-    password: intel_edison
+    Protocol: SFTP  
+    Host name:  **ROBOT IP**  
+    User name: root  
+    password: intel_edison  
  </blockquote>
 * Save as "Intel Robot"
 * Click on Login
