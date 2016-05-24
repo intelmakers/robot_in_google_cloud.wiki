@@ -88,7 +88,7 @@ Otherwise:
 * In a new browser tab goto [Developers Console Credentials page](https://console.developers.google.com/project/_/apis/credentials)
 * Click in "SIGNUP FOR FREE TRIAL" on the top right.
 * Follow the instructions to create a new account
-* When the account is ready go to https://developers.google.com/identity/protocols/application-default-credentials#howtheywork and follow the instructions there 
+* When the account is ready go to [Google Application Default Credentials](https://developers.google.com/identity/protocols/application-default-credentials#howtheywork) and follow the instructions  in part #1 from a to f in order to get a .json credentials file
 8. Move car using your smartphone/laptop and car's HTTP-server (8080)
 9. Connect to Google cloud with example
 10. Combine everything and be creative.
