@@ -44,8 +44,7 @@ Otherwise:
  <code>
     ifconfig | grep "inet addr" | tail -1
  </code>
-
-* take the inet address and put it in your browser 
+* take the inet address and put it in your browser (example: 192.168.0.104)
 
 #### <u> Connect to Edisson through WLAN using Putty SSH </u>
 
