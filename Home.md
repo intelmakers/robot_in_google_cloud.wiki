@@ -18,18 +18,27 @@
     Pickup your Robot - the Edison chip has a sticker on it with the writing **edison"number"** (example: edison17)  
     Type in your broswer http://**edison"number"**.local/ (for example: http://edison17.local/)
 
-    If you get to a page with Intel Logo and title "Device Information you can skip to stage ""
+If you got to a page with Intel Logo and title "Device Information you can skip to stage ""
 
 Otherwise:
-* Get A micro USB data cable
-* Connect the cable to the serial port of your Edison board.
-** For the large breakout board blue it is the entry on the right bottom side of the board
-** For the Sparkfun version of car (small red card bundle) you have to disconnect the cable connected to console port and connect your cable instead. 
+* Install [Intel Edison Driver](http://downloadmirror.intel.com/24909/eng/IntelEdisonDriverSetup1.2.1.exe) 
+* Get A micro USB data cable  
+* Connect the cable to the serial port of your Edison board.  
+  - For the large breakout board blue it is the entry on the right bottom side of the board  
+  - For the Sparkfun version of car (small red card bundle) you have to disconnect the cable connected to console port and connect your cable instead.   
+* Open Device Manager  (Windows Start -> Device Manager)
+* Find the COM number for "USB Serial Port"
+* Start Putty and set:
+ <blockquote>
+    Connection type: Serial  
+    Serial Line:  The COM number you found   
+    Speed: 115200  
+ </blockquote>
+
+#### <u> Connect to Edisson through WLAN using Putty SSH </u>
 
 
-
-5. (optional if wired access will be necessary) Install [Intel Edison Driver](http://downloadmirror.intel.com/24909/eng/IntelEdisonDriverSetup1.2.1.exe) 
-6. Connect to Edisson through WLAN using Putty SSH
+#### <u> Setup Google Account </u>
 7. Create Google Account: TBD  
 8. Move car using your smartphone/laptop and car's HTTP-server (8080)
 9. Connect to Google cloud with example
