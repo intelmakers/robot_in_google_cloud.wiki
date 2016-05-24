@@ -67,8 +67,25 @@ Otherwise:
 * This should be kept open till the end of the session (you can re-open if it gets disconnected)
 
 #### <u> Connect to Edison with WinSCP </u>
+* Create a folder on your computer that you will use for this workshop
+* Start WinSCP
+* Select New Connection
+ <blockquote>
+    Protocol: SFTP
+    Host name:  **ROBOT IP**
+    User name: root
+    password: intel_edison
+ </blockquote>
+* Save as "Intel Robot"
+* Click on Login
+* In the pop up window that starts with "Continue Connecting ..." Click Yes. 
+* Wait a few seconds and a window with file structure on your computer on the left and root home dir on the Edison will appear.
+* On the Edison side (The right) create a new folder with your name
+* On your computer Navigate to the folder that you created for workshop
+* Pull the google folder to your machine
 
- 
+
+
 #### <u> Setup Google Account </u>
 7. Create Google Account: TBD  
 8. Move car using your smartphone/laptop and car's HTTP-server (8080)
