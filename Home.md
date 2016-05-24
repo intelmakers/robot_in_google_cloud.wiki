@@ -46,7 +46,8 @@ Otherwise:
  </code>
 * Take the inet address and put it in your browser (example: 192.168.0.104)
   Now you should See a page with Intel Logo and title "Device Information. 
-  this is also your **BASE URL** 
+  this is also your **BASE URL**  
+* Disconnect your computer from the Edison and if required connect back  the cable you disconnected. 
   
 #### <u> Connect to Edisson through WLAN using Putty SSH </u>
 
