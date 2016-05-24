@@ -108,13 +108,13 @@ Go to the Putty window opened before and:
 
 #### <u> update the robot to goto the cloud </u>
 * Hit Ctrl-C to stop the car
-* With WinSCP Copy the json file you got in the previous stage to root homedir
-* In Putty type "export "" 
+* With WinSCP Copy the json file you downloaded to root's homedir
+* In Putty type "export GOOGLE_APPLICATION_CREDENTIALS=/home/root/<your file>"
 * In the file "http_response_handler.py" there are 4 lines commented out with **#CLOUD** un-comment them
+* type: "python edison_web_server.py" again
 
-
-9. Connect to Google cloud with example
-10. Combine everything and be creative.
+#### <u> Combine everything and be creative. </u>
+now it is your turn ...
 
 ##Schematics
 - Configuration#1: [Edison at Sparkfun base and with static camera](
