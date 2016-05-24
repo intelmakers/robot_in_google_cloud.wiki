@@ -33,7 +33,9 @@ Otherwise:
 * Get A micro USB data cable  
 * Connect the cable to the serial port of your Edison board.  
   - For the large breakout board blue it is the entry on the right bottom side of the board  
-  - For the Sparkfun version of car (small red card bundle) you have to disconnect the cable connected to console port and connect your cable instead.   
+  - For the Sparkfun version of car (small red card bundle) you have to disconnect the cable connected to console port 
+![Edison SpartFun](https://github.com/intelmakers/robot_in_google_cloud/blob/master/images/SparkFunConsole.jpg)
+and connect your cable instead.   
 * Open Device Manager  (Windows Start -> Device Manager)
 * Find the COM number for "USB Serial Port"
 * Start Putty and set:
