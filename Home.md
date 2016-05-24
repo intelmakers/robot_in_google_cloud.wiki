@@ -84,10 +84,10 @@ Otherwise:
 * On your computer Navigate to the folder that you created for workshop
 * Pull the google folder to your machine
 
-
-
 #### <u> Setup Google Account </u>
-7. Create Google Account: TBD  
+* In a new browser tab goto [Developers Console Credentials page](https://console.developers.google.com/project/_/apis/credentials)
+* Click in "SIGNUP FOR FREE TRIAL" on the top right.
+* Follow the instructions to create a new account
 8. Move car using your smartphone/laptop and car's HTTP-server (8080)
 9. Connect to Google cloud with example
 10. Combine everything and be creative.
