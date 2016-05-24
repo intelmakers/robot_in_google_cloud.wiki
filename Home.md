@@ -97,6 +97,7 @@ Go to the Putty window opened before and:
 * type: "cd <folder>" where folder is the folder you created in previous step
 * type: python edison_web_server.py
 * Now open a browser with BASE URL:8080 to start controlling your robot (example: http://192.168.0.104:8080/)
+* Move car using your smartphone/laptop and car's HTTP-server (8080)
 
 
 #### <u> Setup Google Account </u>
@@ -104,7 +105,14 @@ Go to the Putty window opened before and:
 * Click in "SIGNUP FOR FREE TRIAL" on the top right.
 * Follow the instructions to create a new account
 * When the account is ready go to [Google Application Default Credentials](https://developers.google.com/identity/protocols/application-default-credentials#howtheywork) and follow the instructions  in part #1 from a to f in order to get a .json credentials file
-8. Move car using your smartphone/laptop and car's HTTP-server (8080)
+
+#### <u> update the robot to goto the cloud </u>
+* Hit Ctrl-C to stop the car
+* With WinSCP Copy the json file you got in the previous stage to root homedir
+* In Putty type "export "" 
+* In the file "http_response_handler.py" there are 4 lines commented out with **#CLOUD** un-comment them
+
+
 9. Connect to Google cloud with example
 10. Combine everything and be creative.
 
