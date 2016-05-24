@@ -18,7 +18,7 @@
     Pickup your Robot - the Edison chip has a sticker on it with the writing **edison"number"** (example: edison17)  
     Type in your browser URL   http://**edison"number"**.local/ (for example: http://edison17.local/)
 
-If you got to a page with Intel Logo and title "Device Information you can skip to stage [Connect to Edisson through WLAN using Putty SSH ](https://github.com/intelmakers/robot_in_google_cloud/wiki#-connect-to-edisson-through-wlan-using-putty-ssh-)
+If you got to a page with Intel Logo and title "Device Information then http://**edison"number"**.local/ will be considered as **BASE URL** and you can skip to stage [Connect to Edisson through WLAN using Putty SSH ](https://github.com/intelmakers/robot_in_google_cloud/wiki#-connect-to-edisson-through-wlan-using-putty-ssh-)
 
 Otherwise:
 * Install [Intel Edison Driver](http://downloadmirror.intel.com/24909/eng/IntelEdisonDriverSetup1.2.1.exe) 
@@ -44,8 +44,10 @@ Otherwise:
  <code>
     ifconfig | grep "inet addr" | tail -1
  </code>
-* take the inet address and put it in your browser (example: 192.168.0.104)
-
+* Take the inet address and put it in your browser (example: 192.168.0.104)
+  Now you should See a page with Intel Logo and title "Device Information. 
+  this is also your **BASE URL** 
+  
 #### <u> Connect to Edisson through WLAN using Putty SSH </u>
 
 
