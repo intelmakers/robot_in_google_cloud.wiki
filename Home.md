@@ -15,10 +15,14 @@
 * For copying files between your computer and Edison on other Operating Systems look [here](https://github.com/intelmakers/GETTING-STARTED/wiki/Edison:-Ways-to-Transfer-Files-to-from-Intel-Edison) 
 
 #### <u> Connecting to your robot car </u>
-    Pickup your Robot - the Edison chip has a sticker on it with the writing **edison"number"** (example: edison17)  
-    Type in your browser URL   http://**edison"number"**.local/ (for example: http://edison17.local/)
+Pickup your Robot - the Edison chip has a sticker on it with the writing **edison"number"** (example: edison17)  
+Type in your browser URL   http://**edison"number"**.local/ (for example: http://edison17.local/)
 
-If you got to a page with Intel Logo and title "Device Information then http://**edison"number"**.local/ will be considered as **BASE URL** and you can skip to stage [Connect to Edisson through WLAN using Putty SSH ](https://github.com/intelmakers/robot_in_google_cloud/wiki#-connect-to-edisson-through-wlan-using-putty-ssh-)
+* If you got to a page with Intel Logo and title "Device Information"   
+  - **BASE URL** = http://**edison"number"**.local/  
+  -  **ROBOT IP** = **edison"number"**.local 
+  -  You can skip to stage [Connect to Edisson through WLAN using Putty SSH ](https://github.com/intelmakers/robot_in_google_cloud/wiki#-connect-to-edisson-through-wlan-using-putty-ssh-)
+
 
 Otherwise:
 * Install [Intel Edison Driver](http://downloadmirror.intel.com/24909/eng/IntelEdisonDriverSetup1.2.1.exe) 
