@@ -1,9 +1,12 @@
 #Information for the Event
 ##Step-by-step
 1. Connect yoru computer to WLAN (you can connect also your phone if you would like to control the robot via your phone)
-   hotspot name: intel_makers
-   password: 23456789 
-2. Install Putty from [http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html here]
+      hotspot name: intel_makers
+      <br>password: 23456789 
+2. Install Putty:
+   - Windows version is found [here](https://the.earth.li/~sgtatham/putty/latest/x86/putty.exe)  
+   - For other OS look [here](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
+
 
 3. Install WinScp
 4. (optional if wired access will be necessary) Install [Intel Edison Driver](http://downloadmirror.intel.com/24909/eng/IntelEdisonDriverSetup1.2.1.exe) 
