@@ -21,9 +21,13 @@
     If you get to a page with Intel Logo and title "Device Information you can skip to stage ""
 
 Otherwise:
+* Get A micro USB data cable
+* Connect the cable to the serial port of your Edison board.
+** For the large breakout board blue it is the entry on the right bottom side of the board
+** For the Sparkfun version of car (small red card bundle) you have to disconnect the cable connected to console port and connect your cable instead. 
 
 
-Try connecting in your browser to 
+
 5. (optional if wired access will be necessary) Install [Intel Edison Driver](http://downloadmirror.intel.com/24909/eng/IntelEdisonDriverSetup1.2.1.exe) 
 6. Connect to Edisson through WLAN using Putty SSH
 7. Create Google Account: TBD  
