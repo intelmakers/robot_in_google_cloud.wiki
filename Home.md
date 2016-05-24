@@ -84,6 +84,8 @@ Otherwise:
 * On your computer Navigate to the folder that you created for workshop
 * Pull the google folder to your machine
 
+##### <u> Power up and test drive your robot </u>
+
 #### <u> Setup Google Account </u>
 * In a new browser tab goto [Developers Console Credentials page](https://console.developers.google.com/project/_/apis/credentials)
 * Click in "SIGNUP FOR FREE TRIAL" on the top right.
