@@ -12,7 +12,10 @@
 
 #### <u> Install WinScp </u>
 * From [here](https://winscp.net/eng/docs/guide_install)  
-   * Choose Typical Installation and Commander Interface (for other options accept the default)  
+  Choose:  
+  - Typical Installation
+  - Commander Interface
+  - Accept the defaults for everything else 
 * For copying files between your computer and Edison on other Operating Systems look [here](https://github.com/intelmakers/GETTING-STARTED/wiki/Edison:-Ways-to-Transfer-Files-to-from-Intel-Edison) 
 
 #### <u> Connecting to your robot car </u>
@@ -96,6 +99,7 @@ Otherwise:
 10. Combine everything and be creative.
 
 ##Schematics
+![xxx](https://github.com/intelmakers/robot_in_google_cloud/blob/master/schematics/pics_event/ver01_sparcfun.jpg)
 - Configuration#1: [Edison at Sparkfun base and with static camera](
 https://github.com/intelmakers/robot_in_google_cloud/blob/master/schematics/pics_event/ver01_sparcfun.jpg)
 - Configuration#2: [Edison at Sparkfun and with moving camera](https://github.com/intelmakers/robot_in_google_cloud/blob/master/schematics/pics_event/ver02_sparkfun_servo.jpg)
