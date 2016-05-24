@@ -5,17 +5,24 @@
       <br>password: 23456789 
 2. Install Putty:
    - Windows version is found [here](https://the.earth.li/~sgtatham/putty/latest/x86/putty.exe)  
-   - For other OS look [here](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
+   - For other Operating Systems check [here](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
+
+3. Install WinScp from [here](https://winscp.net/eng/docs/guide_install)  
+   For copying files between your computer and Edison on other Operating Systems look [here](https://github.com/intelmakers/GETTING-STARTED/wiki/Edison:-Ways-to-Transfer-Files-to-from-Intel-Edison) 
+4. Connecting to your robot car:  
+    Pickup your Robot - the Edison chip has a sticker on it with the writing **edison"number"** (example: edison17)  
+    Type in your broswer http://**edison"number"**.local/ (for example: http://edison17.local/)
+
+    If you get to a page with Intel Logo and title "Device Information you can skip to stage 6 ""
 
 
-3. Install WinScp
-4. (optional if wired access will be necessary) Install [Intel Edison Driver](http://downloadmirror.intel.com/24909/eng/IntelEdisonDriverSetup1.2.1.exe) 
-5. Connect to Edisson through WLAN using Putty SSH
-6. Create Google Account: TBD  
-7. Move car using your smartphone/laptop and car's HTTP-server (8080)
-8. Connect to Google cloud with example
-9. Combine everything and be creative.
-
+Try connecting in your browser to 
+5. (optional if wired access will be necessary) Install [Intel Edison Driver](http://downloadmirror.intel.com/24909/eng/IntelEdisonDriverSetup1.2.1.exe) 
+6. Connect to Edisson through WLAN using Putty SSH
+7. Create Google Account: TBD  
+8. Move car using your smartphone/laptop and car's HTTP-server (8080)
+9. Connect to Google cloud with example
+10. Combine everything and be creative.
 
 ##Schematics
 - Configuration#1: [Edison at Sparkfun base and with static camera](
