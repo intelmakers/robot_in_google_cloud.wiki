@@ -94,9 +94,9 @@ If the above option didn't work:
 Go to the Putty window opened before and:
 * type: "cd <folder>" where folder is the folder you created in previous step
 * type: python edison_web_server.py
-* Now open a browser with BASE URL:8080 to start controlling your robot (example: http://192.168.0.104:8080/)
+On your Computer
+* Open a browser with BASE URL:8080 to start controlling your robot (example: http://192.168.0.104:8080/)
 * Move car using your smartphone/laptop and car's HTTP-server (8080)
-
 
 #### <u> Setup Google Account </u>
 * In a new browser tab goto [Developers Console Credentials page](https://console.developers.google.com/project/_/apis/credentials)
