@@ -28,13 +28,12 @@ Type in your browser URL   http://**edison"number"**.local/ (for example: http:/
   -  You can skip to stage [Connect to Edisson through WLAN using Putty SSH ](https://github.com/intelmakers/robot_in_google_cloud/wiki#-connect-to-edisson-through-wlan-using-putty-ssh-)
 
 If the above option didn't work:
-* Install [Intel Edison Driver](http://downloadmirror.intel.com/24909/eng/IntelEdisonDriverSetup1.2.1.exe) 
-* Get A micro USB data cable  
+* Install [Intel Edison Driver](http://downloadmirror.intel.com/24909/eng/IntelEdisonDriverSetup1.2.1.exe) on your computer
+* Get a micro USB data cable  
 * Connect the cable to the serial port of your Edison board.  
-  - For the large breakout board blue it is the entry on the right bottom side of the board  
-  - For the Sparkfun version of car (small red card bundle) you have to disconnect the cable connected to console port 
-
-and connect your cable instead.   
+  - For the large breakout board (blue), it is the entry on the right bottom side of the board 
+  - For the Sparkfun version (red) you have to disconnect the cable connected to console port and use it
+ 
 * Open Device Manager  (Windows Start -> Device Manager)
 * Find the COM number for "USB Serial Port"
 * Start Putty and set:
