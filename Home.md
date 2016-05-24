@@ -1,6 +1,6 @@
 #Information for the Event
-##Step-bystep
-1. Connect to WLAN: TBD
+##Step-by-step
+1. Connect to WLAN
 2. Install Putty
 3. Install WinScp
 4. (optional if wired access will be necessary) Install [Intel Edison Driver](http://downloadmirror.intel.com/24909/eng/IntelEdisonDriverSetup1.2.1.exe) 
