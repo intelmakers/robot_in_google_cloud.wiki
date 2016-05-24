@@ -16,9 +16,9 @@
 
 #### <u> Connecting to your robot car </u>
     Pickup your Robot - the Edison chip has a sticker on it with the writing **edison"number"** (example: edison17)  
-    Type in your broswer http://**edison"number"**.local/ (for example: http://edison17.local/)
+    Type in your browser URL   http://**edison"number"**.local/ (for example: http://edison17.local/)
 
-If you got to a page with Intel Logo and title "Device Information you can skip to stage ""
+If you got to a page with Intel Logo and title "Device Information you can skip to stage [Connect to Edisson through WLAN using Putty SSH ](https://github.com/intelmakers/robot_in_google_cloud/wiki#-connect-to-edisson-through-wlan-using-putty-ssh-)
 
 Otherwise:
 * Install [Intel Edison Driver](http://downloadmirror.intel.com/24909/eng/IntelEdisonDriverSetup1.2.1.exe) 
@@ -34,6 +34,18 @@ Otherwise:
     Serial Line:  The COM number you found   
     Speed: 115200  
  </blockquote>
+* Click Open and in the new window press enter until you get a unix logon prompt (1-3 times)
+* Login
+ <blockquote>
+      username: root
+      <br>password: intel_edison 
+ </blockquote>
+* enter the following command:
+ <code>
+    ifconfig | grep "inet addr" | tail -1
+ </code>
+
+* take the inet address and put it in your browser 
 
 #### <u> Connect to Edisson through WLAN using Putty SSH </u>
 
