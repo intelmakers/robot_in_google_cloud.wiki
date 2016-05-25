@@ -1,4 +1,3 @@
-#Information for the Event
 ##Step-by-step
 ####<u>Connect your computer to WLAN</u>  
 (you can connect also your phone, if you would like to control the robot via your phone)  
