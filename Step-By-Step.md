@@ -84,7 +84,7 @@ If the above option didn't work:
 * Wait a few seconds and a window with file structure on your computer on the left and root home dir on the Edison will appear.
 * On your computer (Left side) Navigate to the folder that you created for workshop
 * On Edison side (The Right pane) Right-click on google folder and select download and click OK
-   -- If google folder is missing you can download the code [here](https://github.com/intelmakers/robot_in_google_cloud/archive/master.zip) and use the "Main" Folder.
+   -- If google folder is missing you can **[download the code here] (https://github.com/intelmakers/robot_in_google_cloud/archive/master.zip)** and use the **source_code/latest** Folder.
 * On your computer (Left side) Right-click on google folder and select rename (and give it some unique name - your name is good)
 * Right-click on the renamed folder and click on upload - this will create a folder with the same name on the Edison.
 * Now you can work on these files directly from your computer and when you will do upload again the files on the Edison will get updated
