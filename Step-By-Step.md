@@ -107,7 +107,8 @@ On your Computer
 * Hit Ctrl-C to stop the car
 * With WinSCP Copy the json file you downloaded to root's homedir
 * In Putty type "export GOOGLE_APPLICATION_CREDENTIALS=/home/root/<your file>"
-* In the file "http_response_handler.py" there are 4 lines commented out with **#CLOUD** un-comment them
+* In the file edison_web_server.py (or http_response_handler.py depending on code version) there are **4 lines commented out with **#CLOUD**** 
+* un-comment them by removing **#CLOUD**** 
 * type: "python edison_web_server.py" again
 * Your application will fail and give you a URL to enable your credentials - enter it in your computer browser and click enable.
 * type: "python edison_web_server.py" again now it should work.
