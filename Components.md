@@ -19,4 +19,4 @@ Lightweight Indoors, Less Flexible (Sparkfun constraints in pins/IF number), Exp
 ==Platform2 (Edison+Arduino)
 Stable Indoors/Outdoors, More Flexible, Cheaper
 - uC + Base+ Breakout (GPIO/AnOut/AnIn + USB host) https://www.sparkfun.com/products/13097 
-- Stronger H-bridge: [L298N h-bridge]:(http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2050601.m570.l1313.TR0.TRC0.H0.XL298N+Dual+H-Bridge.TRS0&_nkw=L298N+Dual+H-Bridge&_sacat=0)
+- Stronger H-bridge: [L298N h-bridge](http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2050601.m570.l1313.TR0.TRC0.H0.XL298N+Dual+H-Bridge.TRS0&_nkw=L298N+Dual+H-Bridge&_sacat=0)
